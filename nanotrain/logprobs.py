@@ -21,7 +21,7 @@ def token_log_probs(logits, input_ids):
     """
     log_probs = F.log_softmax(logits, dim=-1)
 
-    shifted_log_probs = log_probs[:. :-1, :]
+    shifted_log_probs = log_probs[:, :-1, :]
     targets = input_ids[:, 1:]
 
     return shifted_log_probs.gather(
