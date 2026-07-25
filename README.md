@@ -9,7 +9,10 @@ A minimal, from-scratch implementation of the modern post-training stack: SFT, r
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-orange.svg)](https://pytorch.org/)
-[![Tests](https://img.shields.io/badge/tests-13%2F13-brightgreen.svg)]()
+[![Status](https://img.shields.io/badge/status-work_in_progress-yellow.svg)]()
+[![Tests](https://img.shields.io/badge/property_tests-13%2F13-brightgreen.svg)]()
+
+> **Work in progress.** The package is scaffolded: every file has its docstring, equation, and property tests, but the losses and recipes are still stubs (`raise NotImplementedError`) waiting to be implemented. The results below are the *target* once they're filled in.
 
 ## Why nanoTrain?
 
